@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Juan Manuel Lopetegui 👋
 
-<!--
-**Lopetegui/Lopetegui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at **Universidad Nacional de Quilmes (UNQ)**, based in Buenos Aires, Argentina.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying for a **Bachelor's degree in Computer Science** at UNQ (since 2023)
+- 🛠️ IT Technician (Técnico en Informática Personal y Profesional)
+- 💼 Built an internal management app with **AppSheet** at Italcay Ascensores S.A. (Dec 2025 – Apr 2026)
+- 🌎 English: **C1** (EF SET)
+
+## Contact
+
+- 📧 lopeteguijuanma@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/juan-manuel-lopetegui-494437232/)
